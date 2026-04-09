@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Lore Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-container">
+        <header>
+            <h1>Local Lore Explorer</h1>
+            <p>Unearth the history of your current surroundings, or search for a city afar.</p>
+        </header>
+
+        <section id="input-section">
+            <button id="geo-btn" class="primary-btn">
+                <span class="icon">📍</span> Discover My Location's Lore
+            </button>
+            
+            <div class="divider"><span>or</span></div>
+            
+            <form id="manual-form">
+                <input type="text" id="city-input" placeholder="Enter a city name (e.g., Chicago)" required aria-label="City name">
+                <button type="submit" class="secondary-btn">Search</button>
+            </form>
+        </section>
+
+        <div id="loading-state" class="state-message hidden">
+            <div class="spinner"></div>
+            <p>Unearthing history...</p>
+        </div>
+
+        <div id="error-state" class="state-message error hidden" role="alert">
+            <p id="error-text"></p>
+        </div>
+
+        <article id="result-section" class="hidden">
+            <h2 id="result-title"></h2>
+            <div class="image-container">
+                <img id="result-img" src="" alt="Historical location" class="hidden">
+            </div>
+            <p id="result-text"></p>
+            
+            <button id="speak-btn" class="audio-btn">
+                <span class="icon">🔊</span> Read Aloud
+            </button>
+        </article>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
